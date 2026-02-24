@@ -1,0 +1,6 @@
+id_venda,produto,quantidade,valor_unitario,data_venda
+101,Monitor Dell,2,1200.50,2026-02-18
+102,Teclado Mecanico,5,350.00,2026-02-18
+103,Mouse Gamer,10,150.00,2026-02-18
+104,Cabo HDMI,20,45.90,2026-02-18
+105,Suporte Monitor,3,180.00,2026-02-18
